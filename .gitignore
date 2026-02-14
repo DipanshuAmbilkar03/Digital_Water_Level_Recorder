@@ -1,2 +1,9 @@
 .ipynb_checkpoints/
 dataset/
+
+.env
+
+Kinjal_credentials/
+dipanshu_credentials/
+
+igonrant/
