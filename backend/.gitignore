@@ -1,0 +1,8 @@
+.env
+data/
+node_modules
+
+# kinjal atlas db url directory
+k_mongo_dir/
+# dipanshu atlas db url directory
+d_mongo_dir/
